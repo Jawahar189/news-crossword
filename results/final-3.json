@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "SCENE####",
+    "M####B#M#",
+    "I##S#E#C#",
+    "TEUTONIC#",
+    "H##E###O#",
+    "###F#T#Y#",
+    "##OATES##",
+    "###N#S###",
+    "###O#T###"
+  ],
+  "words": [
+    {
+      "answer": "SCENE",
+      "clue": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul ____",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "SMITH",
+      "clue": "Gary Anderson’s vintage display sets up blockbuster clash with Ross ____",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "BEN",
+      "clue": "Bears coach ____ Johnson said this week that Monangai is going to miss “some time”.",
+      "topic": "sports",
+      "source": {
+        "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+        "published_date": "2026-12-30"
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "MCCOY",
+      "clue": "Billy Loughnane blasts past AP ____’s riding record with four-timer at Newcastle",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      },
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "STEFANO",
+      "clue": "“Never a good idea to badmouth one’s own clients, as ____ Gabbana vividly demonstrated,” he said.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "published_date": "2026-12-30"
+      },
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "TEUTONIC",
+      "clue": "I heartily recommend Deutsche Elektronische Musik , a four-volume series of ____ brilliance.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin’ around the Christmas tree",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      },
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "TEST",
+      "clue": "Cox-Smith job swap went wrong and Bedingham seized his chance: ____ match takeaways",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      },
+      "row": 6,
+      "col": 6,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "OATES",
+      "clue": "Joyce Carol ____ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      },
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MCCOY"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "2D",
+          "guess": "BEN"
+        },
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MCCOY"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": "TEUTONIC"
+        },
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "STEFANO"
+        },
+        {
+          "word": "3D",
+          "guess": "MCCOY"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "1A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

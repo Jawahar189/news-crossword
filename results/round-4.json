@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "###AFRICA",
+    "###S#####",
+    "##GAY###I",
+    "##L##M##N",
+    "##O##I##V",
+    "##BOND##I",
+    "##E##D##T",
+    "###PALACE",
+    "#####E###"
+  ],
+  "words": [
+    {
+      "answer": "AFRICA",
+      "clue": "Nortje’s fiery spell revives South ____ after England openers’ fast start",
+      "topic": "sports",
+      "source": {
+        "title": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/headline",
+        "published_date": "2026-12-17"
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "ASA",
+      "clue": "____ Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "published_date": "2026-12-17"
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "GAY",
+      "clue": "Duckett and ____ offer glimpse of a new England before familiar clatter of wickets",
+      "topic": "sports",
+      "source": {
+        "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 3,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "GLOBE",
+      "clue": "We’re speaking on the day The Invite has received seven Golden ____ nominations.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "INVITE",
+      "clue": "Best films of 2026 in the UK: No 2 – The ____",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best films of 2026 in the UK: No 2 – The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "MIDDLE",
+      "clue": "However, global oil and gas prices have fallen back in recent months amid hopes of de-escalation in the ____ East.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bank of England leaves interest rates on hold at 4%",
+        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "published_date": "2026-12-17"
+      },
+      "row": 4,
+      "col": 6,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "BOND",
+      "clue": "Robert Pattinson will be a ‘rock star James ____’, says director Denis Villeneuve",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      },
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "PALACE",
+      "clue": "Bunting knows he will have to improve considerably if he is going to have a deep run at Alexandra ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+        "published_date": "2026-12-17"
+      },
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "id": "6A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BOND"
+        },
+        {
+          "word": "1A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "2A",
+          "guess": "GAY"
+        },
+        {
+          "word": "6A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "3D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1D",
+          "guess": "ASA"
+        },
+        {
+          "word": "4D",
+          "guess": "SECOND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BOND"
+        },
+        {
+          "word": "1A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "2A",
+          "guess": "GAY"
+        },
+        {
+          "word": "2D",
+          "guess": "GLOBE"
+        },
+        {
+          "word": "3D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1D",
+          "guess": "ASA"
+        },
+        {
+          "word": "4D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "BOND"
+        },
+        {
+          "word": "1A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "2A",
+          "guess": "GAY"
+        },
+        {
+          "word": "4D",
+          "guess": "MIDDLE"
+        },
+        {
+          "word": "3D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1D",
+          "guess": "ASA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

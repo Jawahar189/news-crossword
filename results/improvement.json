@@ -1,0 +1,122 @@
+[
+  {
+    "day": "2026-12-14",
+    "scores": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    },
+    "detail_counts": {
+      "sports": 0,
+      "entertainment": 0,
+      "current_affairs": 0
+    },
+    "next_counts": {
+      "sports": 1,
+      "entertainment": 0,
+      "current_affairs": 0
+    },
+    "reason": "Maximum 8 above 6. Add a sports detail to challenge non-specialists.",
+    "baseline": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    }
+  },
+  {
+    "day": "2026-12-15",
+    "scores": {
+      "sports": 8,
+      "entertainment": 7,
+      "current_affairs": 7
+    },
+    "detail_counts": {
+      "sports": 1,
+      "entertainment": 0,
+      "current_affairs": 0
+    },
+    "next_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 0
+    },
+    "reason": "Maximum 8 above 6. Add a entertainment detail to challenge non-specialists.",
+    "baseline": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    }
+  },
+  {
+    "day": "2026-12-16",
+    "scores": {
+      "sports": 7,
+      "entertainment": 7,
+      "current_affairs": 6
+    },
+    "detail_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 0
+    },
+    "next_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "reason": "Maximum 7 above 6. Add a current_affairs detail to challenge non-specialists.",
+    "baseline": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    }
+  },
+  {
+    "day": "2026-12-17",
+    "scores": {
+      "sports": 6,
+      "entertainment": 6,
+      "current_affairs": 6
+    },
+    "detail_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "next_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "reason": "All within target. Hold.",
+    "baseline": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    }
+  },
+  {
+    "day": "2026-12-18",
+    "scores": {
+      "sports": 6,
+      "entertainment": 6,
+      "current_affairs": 6
+    },
+    "detail_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "next_counts": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "reason": "All within target. Hold.",
+    "baseline": {
+      "sports": 8,
+      "entertainment": 8,
+      "current_affairs": 8
+    }
+  }
+]

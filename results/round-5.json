@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "P###SMMT#",
+    "DAYS#A#R#",
+    "C##P#G#U#",
+    "#IBIZA#L#",
+    "###D###Y#",
+    "##TEST###",
+    "###R#####",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "PDC",
+      "clue": "Fallon Sherrock falls at first hurdle at ____ world darts with defeat by Keane Barry",
+      "topic": "sports",
+      "source": {
+        "title": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat by Keane Barry",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/peter-wright-rising-star-henry-coates-michael-van-gerwen-fallon-sherrock",
+        "published_date": "2026-12-18"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "SMMT",
+      "clue": "Mike Hawes, the chief executive of the ____, on Friday called for a significant change to the ZEV mandate.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK car production slumps to lowest November level since 1952",
+        "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+        "published_date": "2026-12-18"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "MAGA",
+      "clue": "“Every guy has been in that situation at some point in time,” quipped ____ sports blowhard Clay Travis.",
+      "topic": "sports",
+      "source": {
+        "title": "You went to a game with your partner. Now your relationship is a reality TV show",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+        "published_date": "2026-12-18"
+      },
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "TRULY",
+      "clue": "South Africa admit they were ‘well and ____ outplayed’ by Baker and England",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      },
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "DAYS",
+      "clue": "Geneviève Bujold, star of Anne of the Thousand ____ and Coma, dies aged 84",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "SPIDER",
+      "clue": "The deal with Sony that brought ____-Man into the fold a decade ago now looks positively quaint in comparison.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "IBIZA",
+      "clue": "Contractors accused of ‘construction cartel’ involving ____ trips and playing golf",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
+        "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+        "published_date": "2026-12-18"
+      },
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "TEST",
+      "clue": "A chocolate box of wickets: is this really the world’s No 1 ____ team?",
+      "topic": "sports",
+      "source": {
+        "title": "A chocolate box of wickets: is this really the world’s No 1 Test team?",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
+        "published_date": "2026-12-18"
+      },
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "5A",
+          "guess": "DAYS"
+        },
+        {
+          "word": "4D",
+          "guess": "TRULY"
+        },
+        {
+          "word": "3D",
+          "guess": "MAGA"
+        },
+        {
+          "word": "1D",
+          "guess": "PDC"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "PAST"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIDER"
+        },
+        {
+          "word": "5A",
+          "guess": "DAYS"
+        },
+        {
+          "word": "4D",
+          "guess": "TRULY"
+        },
+        {
+          "word": "1D",
+          "guess": "PDC"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "DIED"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "5A",
+          "guess": "DAYS"
+        },
+        {
+          "word": "4D",
+          "guess": "TRULY"
+        },
+        {
+          "word": "2A",
+          "guess": "SMMT"
+        },
+        {
+          "word": "1D",
+          "guess": "PDC"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

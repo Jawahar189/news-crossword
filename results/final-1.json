@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "DOOMSDAY#",
+    "E#####M##",
+    "R##G#HELL",
+    "B##I##R##",
+    "Y#ALTRIA#",
+    "###B##C##",
+    "IMPERIAL#",
+    "###R##N##",
+    "TEST#####"
+  ],
+  "words": [
+    {
+      "answer": "DOOMSDAY",
+      "clue": "Dunesday has landed: Avengers: ____ and Dune: Part Three break records at the box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+        "published_date": "2026-12-21"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "DERBY",
+      "clue": "Clamour for switching ____ back to midweek slot is seriously misplaced",
+      "topic": "sports",
+      "source": {
+        "title": "Clamour for switching Derby back to midweek slot is seriously misplaced",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
+        "published_date": "2026-12-21"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "AMERICAN",
+      "clue": "Anglo ____ mine’s toxic spill into Chilean river creates environmental crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+        "published_date": "2026-12-21"
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "GILBERT",
+      "clue": "I’ve got Andrew ____ next and then I don’t know about the game after.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+        "published_date": "2026-12-21"
+      },
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "HELL",
+      "clue": "Henriksen published a comic book, To ____ You Ride, written with Joseph Maddrey, and published by Dark Horse Comics in 2012.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+        "published_date": "2026-12-21"
+      },
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "ALTRIA",
+      "clue": "All the same, a £29bn offer from ____ and Japan Tobacco would be the biggest takeover in London for a decade.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+        "published_date": "2026-12-21"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "IMPERIAL",
+      "clue": "Tobacco firm ____ Brands rejects fresh £29bn bid from US and Japanese rivals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+        "published_date": "2026-12-21"
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "TEST",
+      "clue": "New Zealand secure famous last-gasp ____ win over injury-ravaged Australia",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
+        "published_date": "2026-12-21"
+      },
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "3D",
+          "guess": "GILBERT"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "DERBY"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPERIAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4A",
+          "guess": "HELL"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "DERBY"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPERIAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": "ALTRIA"
+        },
+        {
+          "word": "1A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "1D",
+          "guess": "DERBY"
+        },
+        {
+          "word": "6A",
+          "guess": "IMPERIAL"
+        },
+        {
+          "word": "2D",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-15",
+  "grid": [
+    "##E#####O",
+    "#LAW#M##L",
+    "##S##A##Y",
+    "NOTHING#M",
+    "E####D##P",
+    "G#CARE##I",
+    "R####L##C",
+    "O###DARTS",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "EAST",
+      "clue": "South ____ Water’s funding flop makes it clear: Burnham must define ‘public control’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
+        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+        "published_date": "2026-12-15"
+      },
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "OLYMPICS",
+      "clue": "Golf, equestrian and hockey under threat for 2032 Brisbane ____ – but futsal may get call",
+      "topic": "sports",
+      "source": {
+        "title": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics – but futsal may get call",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics",
+        "published_date": "2026-12-15"
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "LAW",
+      "clue": "‘I was like, “Oh my god, is this my Jude ____?”’: the women inspired to house swap by The Holiday",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+        "published_date": "2026-12-15"
+      },
+      "row": 2,
+      "col": 2,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "MANDELA",
+      "clue": "Before the Tests got under way we played a three-day game in Soweto and before the start we all met ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Jofra Archer can take his England career to next level if used properly in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
+        "published_date": "2026-12-15"
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "NOTHING",
+      "clue": "Johnny Depp to take part in Netflix docuseries: ‘____ was off limits’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      },
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "NEGRO",
+      "clue": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb ____’ before NFL draft",
+      "topic": "sports",
+      "source": {
+        "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+        "published_date": "2026-12-15"
+      },
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "CARE",
+      "clue": "Best movies of 2026 in the US: No 4 – Tender Loving ____",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+        "published_date": "2026-12-15"
+      },
+      "row": 6,
+      "col": 3,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "DARTS",
+      "clue": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World ____ drama",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      },
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LAW"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEGRO"
+        },
+        {
+          "word": "5A",
+          "guess": "NOTHING"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "1D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "CARE"
+        },
+        {
+          "word": "4D",
+          "guess": "MANDELA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LAW"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEGRO"
+        },
+        {
+          "word": "5A",
+          "guess": "NOTHING"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "1D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "CARE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LAW"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": "NEGRO"
+        },
+        {
+          "word": "5A",
+          "guess": "NOTHING"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "1D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "CARE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

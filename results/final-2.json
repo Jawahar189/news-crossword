@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "####PART#",
+    "#P####O##",
+    "#F##N#Y##",
+    "#AFRICAN#",
+    "##I#K#L##",
+    "##OPEN###",
+    "##N######",
+    "ITALY####"
+  ],
+  "words": [
+    {
+      "answer": "PART",
+      "clue": "Dune: ____ Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+        "published_date": "2026-12-22"
+      },
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "ROYAL",
+      "clue": "MPs call in ____ Mail bosses to address ‘national scandal’ of very late deliveries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      },
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "PFA",
+      "clue": "That being said, five of our under-21s are doing the ____ business degree and another is doing a classics degree.",
+      "topic": "sports",
+      "source": {
+        "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+        "published_date": "2026-12-22"
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "NIKE",
+      "clue": "Kevin Durant ‘shocked and saddened’ after ____ abruptly ends lifetime deal over rival youth league",
+      "topic": "sports",
+      "source": {
+        "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+        "published_date": "2026-12-22"
+      },
+      "row": 4,
+      "col": 5,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "AFRICAN",
+      "clue": "England feel different with Stokes in Australian crowds rather than on South ____ pitches",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "FIONA",
+      "clue": "“Rest in peace Lance”, wrote actor ____ Dourif of The Pitt fame.",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "OPEN",
+      "clue": "Jumanji: ____ World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      },
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "ITALY",
+      "clue": "The cinema chain operates in eight countries across Europe, including the UK, ____ and Germany.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+        "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+        "published_date": "2026-12-22"
+      },
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NIKE"
+        },
+        {
+          "word": "3D",
+          "guess": "PFA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5A",
+          "guess": "AFRICAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PART"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "FIONA"
+        },
+        {
+          "word": "4D",
+          "guess": "NIKE"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5A",
+          "guess": "AFRICAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PART"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NIKE"
+        },
+        {
+          "word": "2D",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "7A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "5A",
+          "guess": "AFRICAN"
+        },
+        {
+          "word": "1A",
+          "guess": "PART"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

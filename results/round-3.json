@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#########",
+    "###W#S###",
+    "###O#T#P#",
+    "###R#A#G#",
+    "#MELANIA#",
+    "#E#D##P##",
+    "#R##WILKO",
+    "#Y#######",
+    "#LOZNITSA"
+  ],
+  "words": [
+    {
+      "answer": "WORLD",
+      "clue": "Humphries takes first step on PDC ____ Darts collision course with Littler",
+      "topic": "sports",
+      "source": {
+        "title": "Humphries takes first step on PDC World Darts collision course with Littler",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "published_date": "2026-12-16"
+      },
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "STAN",
+      "clue": "Sebastian ____ to star in Volodymyr Zelenskyy biopic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+        "published_date": "2026-12-16"
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "PGA",
+      "clue": "He won six times in 2025, including the ____ Championship and the Open.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+        "published_date": "2026-12-16"
+      },
+      "row": 3,
+      "col": 8,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "MELANIA",
+      "clue": "But in came two unlikely disruptors – YouTuber Markiplier and first lady ____ Trump – and suddenly things got exciting.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+        "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "MERYL",
+      "clue": "The lion, the witch and the Woodbines: why does ____ Streep’s Aslan sound like she’s on 60 a day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "IPL",
+      "clue": "Young Australian paceman Mahli Beardman bought for $750,000 in ____ auction",
+      "topic": "sports",
+      "source": {
+        "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "WILKO",
+      "clue": "The Range, Homebase and ____ hit by cybersecurity incident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+        "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+        "published_date": "2026-12-16"
+      },
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "LOZNITSA",
+      "clue": "Sergei ____: ‘Did Navalny believe dying in prison was his destiny?’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sergei Loznitsa: ‘Did Navalny believe dying in prison was his destiny?’",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+        "published_date": "2026-12-16"
+      },
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "WILKO"
+        },
+        {
+          "word": "4D",
+          "guess": "MERYL"
+        },
+        {
+          "word": "3D",
+          "guess": "PGA"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "LOZNITSA"
+        },
+        {
+          "word": "5D",
+          "guess": "IPL"
+        },
+        {
+          "word": "2D",
+          "guess": "STAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "WILKO"
+        },
+        {
+          "word": "4D",
+          "guess": "MERYL"
+        },
+        {
+          "word": "4A",
+          "guess": "MELANIA"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "LOZNITSA"
+        },
+        {
+          "word": "5D",
+          "guess": "IPL"
+        },
+        {
+          "word": "2D",
+          "guess": "STAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "WILKO"
+        },
+        {
+          "word": "4D",
+          "guess": "MERYL"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "LOZNITSA"
+        },
+        {
+          "word": "5D",
+          "guess": "IPL"
+        },
+        {
+          "word": "2D",
+          "guess": "STAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

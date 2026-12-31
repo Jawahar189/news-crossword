@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#########",
+    "########N",
+    "#ECB####O",
+    "##O###SIR",
+    "#GOLLUM#T",
+    "##K###I#H",
+    "####S#T##",
+    "##STEPHEN",
+    "####A####"
+  ],
+  "words": [
+    {
+      "answer": "NORTH",
+      "clue": "BP announces $3.6bn deal to exit ____ Sea after more than 60 years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_date": "2026-12-14"
+      },
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "ECB",
+      "clue": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ____",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "COOK",
+      "clue": "White House holds hearing on Lisa ____ in latest effort to oust Fed governor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+        "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 3,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "SIR",
+      "clue": "Letter: ____ Michael Caine obituary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letter: Sir Michael Caine obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/14/letter-sir-michael-caine-obituary",
+        "published_date": "2026-12-14"
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "SMITH",
+      "clue": "Michael ____ delivers vintage darts display to set up PDC worlds clash with Anderson",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "GOLLUM",
+      "clue": "The Lord of the Rings: The Hunt for ____ first trailer takes us back to Middle-earth",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "published_date": "2026-12-14"
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "SEA",
+      "clue": "The question for Burnham after BP’s exit: how many barrels do you want from the North ____?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea?",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+        "published_date": "2026-12-14"
+      },
+      "row": 7,
+      "col": 5,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "STEPHEN",
+      "clue": "‘He’s tougher than people think’: what to expect from ____ Fleming’s England",
+      "topic": "sports",
+      "source": {
+        "title": "‘He’s tougher than people think’: what to expect from Stephen Fleming’s England",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/hes-tougher-than-people-think-what-to-expect-from-stephen-fleming-england",
+        "published_date": "2026-12-14"
+      },
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GOLLUM"
+        },
+        {
+          "word": "3D",
+          "guess": "COOK"
+        },
+        {
+          "word": "1D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "7A",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "SEA"
+        },
+        {
+          "word": "4A",
+          "guess": "SIR"
+        },
+        {
+          "word": "2A",
+          "guess": "ECB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GOLLUM"
+        },
+        {
+          "word": "3D",
+          "guess": "COOK"
+        },
+        {
+          "word": "1D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "7A",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "SEA"
+        },
+        {
+          "word": "4A",
+          "guess": "SIR"
+        },
+        {
+          "word": "2A",
+          "guess": "ECB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GOLLUM"
+        },
+        {
+          "word": "3D",
+          "guess": "COOK"
+        },
+        {
+          "word": "1D",
+          "guess": "NORTH"
+        },
+        {
+          "word": "7A",
+          "guess": "STEPHEN"
+        },
+        {
+          "word": "4D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "SEA"
+        },
+        {
+          "word": "4A",
+          "guess": "SIR"
+        },
+        {
+          "word": "2A",
+          "guess": "ECB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
